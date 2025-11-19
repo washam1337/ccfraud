@@ -1,0 +1,15 @@
+kaggle.json
+*.json
+.env
+secrets.py
+
+.DS_Store
+Thumbs.db
+
+__pycache__/
+*.pyc
+venv/
+env/
+.ipynb_checkpoints/
+*.csv
+*.zip
